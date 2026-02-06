@@ -1,5 +1,1 @@
-❤️ Heart Disease Dataset Analysis
-Overview
-
-This is an interactive Streamlit app that analyzes the Heart Disease Prediction dataset.
-It provides an overview of the data, summary statistics, and interactive visualizations to explore factors contributing to heart disease.
+In this project, I analyzed a heart disease dataset to better understand the factors that may influence heart health. I explored the data to find meaningful patterns and trends, such as how age, cholesterol levels, and blood pressure relate to heart disease. The data was carefully cleaned and organized, and the results were presented using easy-to-understand charts and summaries. This analysis helps clients make informed decisions and provides a clear overview of the data without requiring technical knowledge.
